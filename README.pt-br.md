@@ -4,7 +4,7 @@
 
 **Engenheiro de dados: pipelines em produção, travas de qualidade de dados, experimentos medidos.**
 
-Engenheiro de dados pleno numa entidade brasileira de direitos autorais musicais desde agosto de 2025: Airflow, Spark e Hadoop, Oracle, Grafana e Prometheus. Desde 2024 também trabalho na plataforma de dados (código privado) de uma rede brasileira de franquias de restaurantes: pipelines agendados em Python que carregam um PostgreSQL na AWS, com checagens de qualidade e uma trava de publicação nos conjuntos de dados que têm uma.
+Engenheiro de dados pleno numa entidade brasileira de direitos autorais musicais desde agosto de 2025: Airflow, Spark e Hadoop, Oracle, Grafana e Prometheus. Desde 2024 também atuo como prestador de serviço (PJ) na plataforma de dados (código privado) de uma rede brasileira de franquias de restaurantes: pipelines agendados em Python que carregam um PostgreSQL na AWS, com checagens de qualidade e uma trava de publicação nos conjuntos de dados que têm uma.
 
 Rio de Janeiro, Brasil · [LinkedIn](https://www.linkedin.com/in/bruno-maia-931124146/)
 

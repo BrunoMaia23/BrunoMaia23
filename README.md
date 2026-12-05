@@ -4,7 +4,7 @@
 
 **Data engineer: production data pipelines, data-quality gates, measured experiments.**
 
-Mid-level data engineer at a Brazilian music-rights organization since August 2025: Airflow, Spark and Hadoop, Oracle, Grafana and Prometheus. Since 2024 I have also worked on the private data platform of a Brazilian restaurant-franchise company: scheduled Python pipelines that load PostgreSQL on AWS, with data-quality checks and a publish gate on the datasets that have one.
+Mid-level data engineer at a Brazilian music-rights organization since August 2025: Airflow, Spark and Hadoop, Oracle, Grafana and Prometheus. Since 2024 I have also worked, as an independent contractor, on the private data platform of a Brazilian restaurant-franchise company: scheduled Python pipelines that load PostgreSQL on AWS, with data-quality checks and a publish gate on the datasets that have one.
 
 Rio de Janeiro, Brazil · [LinkedIn](https://www.linkedin.com/in/bruno-maia-931124146/)
 
